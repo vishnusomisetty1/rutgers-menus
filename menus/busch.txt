@@ -1,0 +1,565 @@
+M2026-12-28 Breakfast
+SBagels
+I--Plain Bagels
+I--Whole Wheat Bagel
+I--Cinnamon Raisin Bagels
+I--Egg Bagel
+I--Everything Bagel
+I--Garlic Bagel
+I--Jalapeno Bagel
+I--Onion Bagel
+I--Poppy Bagel
+I--Salt Bagel
+I--Sesame Bagel
+I--Sundried Tomato Bagel
+SYogurt Bar
+I--Plain Greek Chobani Yogurt
+I--Strawberry Yogurt
+I--Vanilla Yogurt
+I--Granola Oats & Honey
+SBreads
+I-vEnglish Muffin
+I-vPanini Bread
+I-vPita Bread
+I-vSliced Pumpernickel Bread
+I-vSliced Rye Bread
+I-vSliced Whole Wheat Bread
+I-vSliced White Bread
+I-vVariety Wraps
+I-vMedium Kaiser Roll
+SFresh Fruit
+I-vGranny Smith Apples
+I-vRed Delicious Apples
+I-vBananas
+I-vWhole Oranges
+I-vRed Grapefruit
+I-vStrawberries
+I-vGreen Seedless Grapes
+I-vRed Seedless Grapes
+I-vWatermelon
+I-vCut Honeydew Melon
+I-vCut Pineapple
+I-vCut Canteloupe
+M2026-12-28 Lunch
+SYogurt Bar
+I--Plain Greek Chobani Yogurt
+I--Vanilla Yogurt
+I--Strawberry Yogurt
+I--Granola Oats & Honey
+SSalad Bar
+I-vSpring Mix Greens
+I-vChopped Romaine Lettuce
+I-vBaby Spinach
+I-vShredded Red Cabbage
+I-vCherry Tomatoes
+I-vTomato Wedges
+I-vCucumbers
+I-vRed Onion
+I-vBroccoli Florets
+I-vCauliflower Florets
+I-vSliced Mushrooms
+I-vShredded Carrots
+I-vChopped Sweet Red Peppers
+I-vBaby Corn
+I-vCorn Kernels
+I-vSliced Beets
+I-vArtichoke Hearts
+I--Croutons
+I--Hardboiled Eggs
+I-vDiced Tofu
+I-vWhite Cannellini Bean
+I-vKidney Beans
+I-vChickpeas
+I-vSeasoned Black Beans
+I--Shredded Cheddar Cheese
+I--Shredded Mozzarella Cheese
+I--Crumbled Feta Cheese
+I-vKalamata Olives
+I-vWhole Black Pitted Olives
+I-vRipe Sliced Olives
+I-vPickle Chips
+I-vPepperoncini Peppers
+I-vMarinated Artichoke Hearts
+I-vWasabi Peas
+SSalad Dressing
+I--Caesar Dressing
+I-vGolden Italian Dressing
+I--Ranch Dressing
+I--Balsamic Vinaigrette
+I--Bleu Cheese Dressing
+I--Thousand Island Dressing
+I-vFrench Dressing
+I-vRaspberry Vinagrette
+SFresh Fruit
+I-vGranny Smith Apples
+I-vRed Delicious Apples
+I-vBananas
+I-vWhole Oranges
+I-vRed Grapefruit
+I-vStrawberries
+I-vGreen Seedless Grapes
+I-vRed Seedless Grapes
+I-vWatermelon
+I-vCut Honeydew Melon
+I-vCut Pineapple
+I-vCut Canteloupe
+SBreads
+I-vEnglish Muffin
+I-vPanini Bread
+I-vPita Bread
+I-vSliced Pumpernickel Bread
+I-vSliced Rye Bread
+I-vSliced Whole Wheat Bread
+I-vSliced White Bread
+I-vVariety Wraps
+I-vMedium Kaiser Roll
+M2026-12-28 Dinner
+SYogurt Bar
+I--Plain Greek Chobani Yogurt
+I--Vanilla Yogurt
+I--Strawberry Yogurt
+I--Granola Oats & Honey
+SSalad Bar
+I-vSpring Mix Greens
+I-vChopped Romaine Lettuce
+I-vBaby Spinach
+I-vShredded Red Cabbage
+I-vCherry Tomatoes
+I-vTomato Wedges
+I-vCucumbers
+I-vRed Onion
+I-vBroccoli Florets
+I-vCauliflower Florets
+I-vSliced Mushrooms
+I-vShredded Carrots
+I-vChopped Sweet Red Peppers
+I-vBaby Corn
+I-vCorn Kernels
+I-vSliced Beets
+I-vArtichoke Hearts
+I--Croutons
+I--Hardboiled Eggs
+I-vDiced Tofu
+I-vWhite Cannellini Bean
+I-vKidney Beans
+I-vChickpeas
+I-vSeasoned Black Beans
+I--Shredded Cheddar Cheese
+I--Shredded Mozzarella Cheese
+I--Crumbled Feta Cheese
+I-vKalamata Olives
+I-vWhole Black Pitted Olives
+I-vRipe Sliced Olives
+I-vPickle Chips
+I-vPepperoncini Peppers
+I-vMarinated Artichoke Hearts
+I-vWasabi Peas
+SSalad Dressing
+I--Caesar Dressing
+I-vGolden Italian Dressing
+I--Ranch Dressing
+I--Balsamic Vinaigrette
+I--Bleu Cheese Dressing
+I--Thousand Island Dressing
+I-vFrench Dressing
+I-vRaspberry Vinagrette
+SFresh Fruit
+I-vGranny Smith Apples
+I-vRed Delicious Apples
+I-vBananas
+I-vWhole Oranges
+I-vRed Grapefruit
+I-vStrawberries
+I-vGreen Seedless Grapes
+I-vRed Seedless Grapes
+I-vWatermelon
+I-vCut Honeydew Melon
+I-vCut Pineapple
+I-vCut Canteloupe
+SBreads
+I-vEnglish Muffin
+I-vPanini Bread
+I-vPita Bread
+I-vSliced Pumpernickel Bread
+I-vSliced Rye Bread
+I-vSliced Whole Wheat Bread
+I-vSliced White Bread
+I-vVariety Wraps
+I-vMedium Kaiser Roll
+M2026-12-29 Breakfast
+SBagels
+I--Plain Bagels
+I--Whole Wheat Bagel
+I--Cinnamon Raisin Bagels
+I--Egg Bagel
+I--Everything Bagel
+I--Garlic Bagel
+I--Jalapeno Bagel
+I--Onion Bagel
+I--Poppy Bagel
+I--Salt Bagel
+I--Sesame Bagel
+I--Sundried Tomato Bagel
+SYogurt Bar
+I--Plain Greek Chobani Yogurt
+I--Strawberry Yogurt
+I--Vanilla Yogurt
+I--Granola Oats & Honey
+SBreads
+I-vEnglish Muffin
+I-vPanini Bread
+I-vPita Bread
+I-vSliced Pumpernickel Bread
+I-vSliced Rye Bread
+I-vSliced Whole Wheat Bread
+I-vSliced White Bread
+I-vVariety Wraps
+I-vMedium Kaiser Roll
+SFresh Fruit
+I-vGranny Smith Apples
+I-vRed Delicious Apples
+I-vBananas
+I-vWhole Oranges
+I-vRed Grapefruit
+I-vStrawberries
+I-vGreen Seedless Grapes
+I-vRed Seedless Grapes
+I-vWatermelon
+I-vCut Honeydew Melon
+I-vCut Pineapple
+I-vCut Canteloupe
+M2026-12-29 Lunch
+SYogurt Bar
+I--Plain Greek Chobani Yogurt
+I--Vanilla Yogurt
+I--Strawberry Yogurt
+I--Granola Oats & Honey
+SSalad Bar
+I-vSpring Mix Greens
+I-vChopped Romaine Lettuce
+I-vBaby Spinach
+I-vShredded Red Cabbage
+I-vCherry Tomatoes
+I-vTomato Wedges
+I-vCucumbers
+I-vRed Onion
+I-vBroccoli Florets
+I-vCauliflower Florets
+I-vSliced Mushrooms
+I-vShredded Carrots
+I-vChopped Sweet Red Peppers
+I-vBaby Corn
+I-vCorn Kernels
+I-vSliced Beets
+I-vArtichoke Hearts
+I--Croutons
+I--Hardboiled Eggs
+I-vDiced Tofu
+I-vWhite Cannellini Bean
+I-vKidney Beans
+I-vChickpeas
+I-vSeasoned Black Beans
+I--Shredded Cheddar Cheese
+I--Shredded Mozzarella Cheese
+I--Crumbled Feta Cheese
+I-vKalamata Olives
+I-vWhole Black Pitted Olives
+I-vRipe Sliced Olives
+I-vPickle Chips
+I-vPepperoncini Peppers
+I-vMarinated Artichoke Hearts
+I-vWasabi Peas
+SSalad Dressing
+I--Caesar Dressing
+I-vGolden Italian Dressing
+I--Ranch Dressing
+I--Balsamic Vinaigrette
+I--Bleu Cheese Dressing
+I--Thousand Island Dressing
+I-vFrench Dressing
+I-vRaspberry Vinagrette
+SFresh Fruit
+I-vGranny Smith Apples
+I-vRed Delicious Apples
+I-vBananas
+I-vWhole Oranges
+I-vRed Grapefruit
+I-vStrawberries
+I-vGreen Seedless Grapes
+I-vRed Seedless Grapes
+I-vWatermelon
+I-vCut Honeydew Melon
+I-vCut Pineapple
+I-vCut Canteloupe
+SBreads
+I-vEnglish Muffin
+I-vPanini Bread
+I-vPita Bread
+I-vSliced Pumpernickel Bread
+I-vSliced Rye Bread
+I-vSliced Whole Wheat Bread
+I-vSliced White Bread
+I-vVariety Wraps
+I-vMedium Kaiser Roll
+M2026-12-29 Dinner
+SYogurt Bar
+I--Plain Greek Chobani Yogurt
+I--Vanilla Yogurt
+I--Strawberry Yogurt
+I--Granola Oats & Honey
+SSalad Bar
+I-vSpring Mix Greens
+I-vChopped Romaine Lettuce
+I-vBaby Spinach
+I-vShredded Red Cabbage
+I-vCherry Tomatoes
+I-vTomato Wedges
+I-vCucumbers
+I-vRed Onion
+I-vBroccoli Florets
+I-vCauliflower Florets
+I-vSliced Mushrooms
+I-vShredded Carrots
+I-vChopped Sweet Red Peppers
+I-vBaby Corn
+I-vCorn Kernels
+I-vSliced Beets
+I-vArtichoke Hearts
+I--Croutons
+I--Hardboiled Eggs
+I-vDiced Tofu
+I-vWhite Cannellini Bean
+I-vKidney Beans
+I-vChickpeas
+I-vSeasoned Black Beans
+I--Shredded Cheddar Cheese
+I--Shredded Mozzarella Cheese
+I--Crumbled Feta Cheese
+I-vKalamata Olives
+I-vWhole Black Pitted Olives
+I-vRipe Sliced Olives
+I-vPickle Chips
+I-vPepperoncini Peppers
+I-vMarinated Artichoke Hearts
+I-vWasabi Peas
+SSalad Dressing
+I--Caesar Dressing
+I-vGolden Italian Dressing
+I--Ranch Dressing
+I--Balsamic Vinaigrette
+I--Bleu Cheese Dressing
+I--Thousand Island Dressing
+I-vFrench Dressing
+I-vRaspberry Vinagrette
+SFresh Fruit
+I-vGranny Smith Apples
+I-vRed Delicious Apples
+I-vBananas
+I-vWhole Oranges
+I-vRed Grapefruit
+I-vStrawberries
+I-vGreen Seedless Grapes
+I-vRed Seedless Grapes
+I-vWatermelon
+I-vCut Honeydew Melon
+I-vCut Pineapple
+I-vCut Canteloupe
+SBreads
+I-vEnglish Muffin
+I-vPanini Bread
+I-vPita Bread
+I-vSliced Pumpernickel Bread
+I-vSliced Rye Bread
+I-vSliced Whole Wheat Bread
+I-vSliced White Bread
+I-vVariety Wraps
+I-vMedium Kaiser Roll
+M2026-12-30 Breakfast
+SBagels
+I--Plain Bagels
+I--Whole Wheat Bagel
+I--Cinnamon Raisin Bagels
+I--Egg Bagel
+I--Everything Bagel
+I--Garlic Bagel
+I--Jalapeno Bagel
+I--Onion Bagel
+I--Poppy Bagel
+I--Salt Bagel
+I--Sesame Bagel
+I--Sundried Tomato Bagel
+SYogurt Bar
+I--Plain Greek Chobani Yogurt
+I--Strawberry Yogurt
+I--Vanilla Yogurt
+I--Granola Oats & Honey
+SBreads
+I-vEnglish Muffin
+I-vPanini Bread
+I-vPita Bread
+I-vSliced Pumpernickel Bread
+I-vSliced Rye Bread
+I-vSliced Whole Wheat Bread
+I-vSliced White Bread
+I-vVariety Wraps
+I-vMedium Kaiser Roll
+SFresh Fruit
+I-vGranny Smith Apples
+I-vRed Delicious Apples
+I-vBananas
+I-vWhole Oranges
+I-vRed Grapefruit
+I-vStrawberries
+I-vGreen Seedless Grapes
+I-vRed Seedless Grapes
+I-vWatermelon
+I-vCut Honeydew Melon
+I-vCut Pineapple
+I-vCut Canteloupe
+M2026-12-30 Lunch
+SYogurt Bar
+I--Plain Greek Chobani Yogurt
+I--Vanilla Yogurt
+I--Strawberry Yogurt
+I--Granola Oats & Honey
+SSalad Bar
+I-vSpring Mix Greens
+I-vChopped Romaine Lettuce
+I-vBaby Spinach
+I-vShredded Red Cabbage
+I-vCherry Tomatoes
+I-vTomato Wedges
+I-vCucumbers
+I-vRed Onion
+I-vBroccoli Florets
+I-vCauliflower Florets
+I-vSliced Mushrooms
+I-vShredded Carrots
+I-vChopped Sweet Red Peppers
+I-vBaby Corn
+I-vCorn Kernels
+I-vSliced Beets
+I-vArtichoke Hearts
+I--Croutons
+I--Hardboiled Eggs
+I-vDiced Tofu
+I-vWhite Cannellini Bean
+I-vKidney Beans
+I-vChickpeas
+I-vSeasoned Black Beans
+I--Shredded Cheddar Cheese
+I--Shredded Mozzarella Cheese
+I--Crumbled Feta Cheese
+I-vKalamata Olives
+I-vWhole Black Pitted Olives
+I-vRipe Sliced Olives
+I-vPickle Chips
+I-vPepperoncini Peppers
+I-vMarinated Artichoke Hearts
+I-vWasabi Peas
+SSalad Dressing
+I--Caesar Dressing
+I-vGolden Italian Dressing
+I--Ranch Dressing
+I--Balsamic Vinaigrette
+I--Bleu Cheese Dressing
+I--Thousand Island Dressing
+I-vFrench Dressing
+I-vRaspberry Vinagrette
+SFresh Fruit
+I-vGranny Smith Apples
+I-vRed Delicious Apples
+I-vBananas
+I-vWhole Oranges
+I-vRed Grapefruit
+I-vStrawberries
+I-vGreen Seedless Grapes
+I-vRed Seedless Grapes
+I-vWatermelon
+I-vCut Honeydew Melon
+I-vCut Pineapple
+I-vCut Canteloupe
+SBreads
+I-vEnglish Muffin
+I-vPanini Bread
+I-vPita Bread
+I-vSliced Pumpernickel Bread
+I-vSliced Rye Bread
+I-vSliced Whole Wheat Bread
+I-vSliced White Bread
+I-vVariety Wraps
+I-vMedium Kaiser Roll
+M2026-12-30 Dinner
+SYogurt Bar
+I--Plain Greek Chobani Yogurt
+I--Vanilla Yogurt
+I--Strawberry Yogurt
+I--Granola Oats & Honey
+SSalad Bar
+I-vSpring Mix Greens
+I-vChopped Romaine Lettuce
+I-vBaby Spinach
+I-vShredded Red Cabbage
+I-vCherry Tomatoes
+I-vTomato Wedges
+I-vCucumbers
+I-vRed Onion
+I-vBroccoli Florets
+I-vCauliflower Florets
+I-vSliced Mushrooms
+I-vShredded Carrots
+I-vChopped Sweet Red Peppers
+I-vBaby Corn
+I-vCorn Kernels
+I-vSliced Beets
+I-vArtichoke Hearts
+I--Croutons
+I--Hardboiled Eggs
+I-vDiced Tofu
+I-vWhite Cannellini Bean
+I-vKidney Beans
+I-vChickpeas
+I-vSeasoned Black Beans
+I--Shredded Cheddar Cheese
+I--Shredded Mozzarella Cheese
+I--Crumbled Feta Cheese
+I-vKalamata Olives
+I-vWhole Black Pitted Olives
+I-vRipe Sliced Olives
+I-vPickle Chips
+I-vPepperoncini Peppers
+I-vMarinated Artichoke Hearts
+I-vWasabi Peas
+SSalad Dressing
+I--Caesar Dressing
+I-vGolden Italian Dressing
+I--Ranch Dressing
+I--Balsamic Vinaigrette
+I--Bleu Cheese Dressing
+I--Thousand Island Dressing
+I-vFrench Dressing
+I-vRaspberry Vinagrette
+SFresh Fruit
+I-vGranny Smith Apples
+I-vRed Delicious Apples
+I-vBananas
+I-vWhole Oranges
+I-vRed Grapefruit
+I-vStrawberries
+I-vGreen Seedless Grapes
+I-vRed Seedless Grapes
+I-vWatermelon
+I-vCut Honeydew Melon
+I-vCut Pineapple
+I-vCut Canteloupe
+SBreads
+I-vEnglish Muffin
+I-vPanini Bread
+I-vPita Bread
+I-vSliced Pumpernickel Bread
+I-vSliced Rye Bread
+I-vSliced Whole Wheat Bread
+I-vSliced White Bread
+I-vVariety Wraps
+I-vMedium Kaiser Roll
+E
