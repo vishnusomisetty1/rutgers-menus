@@ -1,205 +1,3 @@
-M2026-12-28 Breakfast
-SMake Your Own Waffle Station
-I--Belgian Waffles
-SBagels
-I--Plain Bagels
-I--Whole Wheat Bagel
-I--Cinnamon Raisin Bagels
-I--Egg Bagel
-I--Everything Bagel
-I--Garlic Bagel
-I--Jalapeno Bagel
-I--Onion Bagel
-I--Poppy Bagel
-I--Salt Bagel
-I--Sesame Bagel
-I--Sundried Tomato Bagel
-SYogurt Bar
-I--Granola Oats & Honey
-I--Vanilla Yogurt
-I--Plain Greek Chobani Yogurt
-I-vPeaches
-I-vPineapple Tidbits
-I-vPear Slices
-I-vMandarin Oranges
-SBreads
-I-vSliced White Bread
-I-vSliced Whole Wheat Bread
-I-vSliced Rye Bread
-I-vVariety Wraps
-I-vPita Bread
-I-vEnglish Muffin
-I-vMedium Kaiser Roll
-SFresh Fruit
-I-vWatermelon
-I-vStrawberries
-I-vCantaloupe Melon
-I-vRed Seedless Grapes
-I-vHoneydew Melon
-I-vGreen Seedless Grapes
-I-vWhole Oranges
-I-vRed Delicious Apples
-I-vGranny Smith Apples
-I-vBananas
-I-vGolden Pineapple
-M2026-12-28 Lunch
-SYogurt Bar
-I--Plain Greek Chobani Yogurt
-I--Vanilla Yogurt
-I--Granola Oats & Honey
-SMake Your Own Waffle Station
-I--Belgian Waffles
-SCustom Deli Bar (Kiosk)
-I--Thumann's Sliced Turkey
-I--Thumann's Sliced Ham
-I--Genoa Salami
-I--Yellow American Cheese
-I--Sliced Provolone Cheese
-I--Sliced Pepperjack Cheese
-I--Mozzarella Fresh
-SDeli Bar Entree
-I--Chef's Special
-SBreads
-I-vSliced White Bread
-I-vSliced Whole Wheat Bread
-I-vSliced Rye Bread
-I-vVariety Wraps
-I-vPita Bread
-I-vEnglish Muffin
-I-vMedium Kaiser Roll
-I-v4'' Club Roll
-I-v8 Grain Bread
-SFresh Fruit
-I-vWatermelon
-I-vStrawberries
-I-vCantaloupe Melon
-I-vRed Seedless Grapes
-I-vHoneydew Melon
-I-vGreen Seedless Grapes
-I-vWhole Oranges
-I-vRed Delicious Apples
-I-vGranny Smith Apples
-I-vBananas
-I-vGolden Pineapple
-SSalad Bar
-I-vShredded Red Cabbage
-I-vCorn Kernels
-I-vBaby Spinach
-I-vBroccoli Florets
-I-vWhite Cannellini Bean
-I-vSliced Beets
-I-vShredded Carrots
-I-vCucumbers
-I-vTomato Wedges
-I-vIceberg Lettuce
-I-vSliced Mushrooms
-I-vBaby Corn
-I-vRed Onion
-I-vKidney Beans
-I-vCauliflower Florets
-I-vChopped Sweet Red Peppers
-I-vChickpeas
-I-vRomaine Lettuce
-I-vDiced Tofu
-I--Shredded Mozzarella Cheese
-I-vWhole Black Pitted Olives
-I-vRipe Sliced Olives
-I-vPepperoncini Peppers
-I-vKalamata Olives
-I--Croutons
-I--Shredded Cheddar Cheese
-I-vSeasoned Black Beans
-I--Crumbled Feta Cheese
-I--Hardboiled Eggs
-I-vSpring Mix Greens
-SSalad Dressing
-I--Bleu Cheese Dressing
-I-vBalsamic Vinegar
-I-vGolden Italian Dressing
-I-vFrench Dressing
-I--Caesar Dressing
-I--Ranch Dressing
-I--Balsamic Vinaigrette
-I-vCreamy Italian Dressing
-M2026-12-28 Dinner
-SYogurt Bar
-I--Plain Greek Chobani Yogurt
-I--Vanilla Yogurt
-I--Granola Oats & Honey
-SMake Your Own Waffle Station
-I--Belgian Waffles
-SCustom Deli Bar (Kiosk)
-I--Thumann's Sliced Turkey
-I--Thumann's Sliced Ham
-I--Genoa Salami
-I--Yellow American Cheese
-I--Sliced Provolone Cheese
-I--Sliced Pepperjack Cheese
-I--Mozzarella Fresh
-SDeli Bar Entree
-I--Chef's Special
-SBreads
-I-vSliced White Bread
-I-vSliced Whole Wheat Bread
-I-vSliced Rye Bread
-I-vVariety Wraps
-I-vPita Bread
-I-vEnglish Muffin
-I-vMedium Kaiser Roll
-I-v4'' Club Roll
-I-v8 Grain Bread
-SFresh Fruit
-I-vWatermelon
-I-vStrawberries
-I-vCantaloupe Melon
-I-vRed Seedless Grapes
-I-vHoneydew Melon
-I-vGreen Seedless Grapes
-I-vWhole Oranges
-I-vRed Delicious Apples
-I-vGranny Smith Apples
-I-vBananas
-I-vGolden Pineapple
-SSalad Bar
-I-vShredded Red Cabbage
-I-vCorn Kernels
-I-vBaby Spinach
-I-vBroccoli Florets
-I-vWhite Cannellini Bean
-I-vSliced Beets
-I-vShredded Carrots
-I-vCucumbers
-I-vTomato Wedges
-I-vIceberg Lettuce
-I-vSliced Mushrooms
-I-vBaby Corn
-I-vRed Onion
-I-vKidney Beans
-I-vCauliflower Florets
-I-vChopped Sweet Red Peppers
-I-vChickpeas
-I-vRomaine Lettuce
-I-vDiced Tofu
-I--Shredded Mozzarella Cheese
-I-vWhole Black Pitted Olives
-I-vRipe Sliced Olives
-I-vPepperoncini Peppers
-I-vKalamata Olives
-I--Croutons
-I--Shredded Cheddar Cheese
-I-vSeasoned Black Beans
-I--Crumbled Feta Cheese
-I--Hardboiled Eggs
-I-vSpring Mix Greens
-SSalad Dressing
-I--Bleu Cheese Dressing
-I-vBalsamic Vinegar
-I-vGolden Italian Dressing
-I-vFrench Dressing
-I--Caesar Dressing
-I--Ranch Dressing
-I--Balsamic Vinaigrette
-I-vCreamy Italian Dressing
 M2026-12-29 Breakfast
 SMake Your Own Waffle Station
 I--Belgian Waffles
@@ -526,6 +324,208 @@ I--Ranch Dressing
 I--Balsamic Vinaigrette
 I-vCreamy Italian Dressing
 M2026-12-30 Dinner
+SYogurt Bar
+I--Plain Greek Chobani Yogurt
+I--Vanilla Yogurt
+I--Granola Oats & Honey
+SMake Your Own Waffle Station
+I--Belgian Waffles
+SCustom Deli Bar (Kiosk)
+I--Thumann's Sliced Turkey
+I--Thumann's Sliced Ham
+I--Genoa Salami
+I--Yellow American Cheese
+I--Sliced Provolone Cheese
+I--Sliced Pepperjack Cheese
+I--Mozzarella Fresh
+SDeli Bar Entree
+I--Chef's Special
+SBreads
+I-vSliced White Bread
+I-vSliced Whole Wheat Bread
+I-vSliced Rye Bread
+I-vVariety Wraps
+I-vPita Bread
+I-vEnglish Muffin
+I-vMedium Kaiser Roll
+I-v4'' Club Roll
+I-v8 Grain Bread
+SFresh Fruit
+I-vWatermelon
+I-vStrawberries
+I-vCantaloupe Melon
+I-vRed Seedless Grapes
+I-vHoneydew Melon
+I-vGreen Seedless Grapes
+I-vWhole Oranges
+I-vRed Delicious Apples
+I-vGranny Smith Apples
+I-vBananas
+I-vGolden Pineapple
+SSalad Bar
+I-vShredded Red Cabbage
+I-vCorn Kernels
+I-vBaby Spinach
+I-vBroccoli Florets
+I-vWhite Cannellini Bean
+I-vSliced Beets
+I-vShredded Carrots
+I-vCucumbers
+I-vTomato Wedges
+I-vIceberg Lettuce
+I-vSliced Mushrooms
+I-vBaby Corn
+I-vRed Onion
+I-vKidney Beans
+I-vCauliflower Florets
+I-vChopped Sweet Red Peppers
+I-vChickpeas
+I-vRomaine Lettuce
+I-vDiced Tofu
+I--Shredded Mozzarella Cheese
+I-vWhole Black Pitted Olives
+I-vRipe Sliced Olives
+I-vPepperoncini Peppers
+I-vKalamata Olives
+I--Croutons
+I--Shredded Cheddar Cheese
+I-vSeasoned Black Beans
+I--Crumbled Feta Cheese
+I--Hardboiled Eggs
+I-vSpring Mix Greens
+SSalad Dressing
+I--Bleu Cheese Dressing
+I-vBalsamic Vinegar
+I-vGolden Italian Dressing
+I-vFrench Dressing
+I--Caesar Dressing
+I--Ranch Dressing
+I--Balsamic Vinaigrette
+I-vCreamy Italian Dressing
+M2026-12-31 Breakfast
+SMake Your Own Waffle Station
+I--Belgian Waffles
+SBagels
+I--Plain Bagels
+I--Whole Wheat Bagel
+I--Cinnamon Raisin Bagels
+I--Egg Bagel
+I--Everything Bagel
+I--Garlic Bagel
+I--Jalapeno Bagel
+I--Onion Bagel
+I--Poppy Bagel
+I--Salt Bagel
+I--Sesame Bagel
+I--Sundried Tomato Bagel
+SYogurt Bar
+I--Granola Oats & Honey
+I--Vanilla Yogurt
+I--Plain Greek Chobani Yogurt
+I-vPeaches
+I-vPineapple Tidbits
+I-vPear Slices
+I-vMandarin Oranges
+SBreads
+I-vSliced White Bread
+I-vSliced Whole Wheat Bread
+I-vSliced Rye Bread
+I-vVariety Wraps
+I-vPita Bread
+I-vEnglish Muffin
+I-vMedium Kaiser Roll
+SFresh Fruit
+I-vWatermelon
+I-vStrawberries
+I-vCantaloupe Melon
+I-vRed Seedless Grapes
+I-vHoneydew Melon
+I-vGreen Seedless Grapes
+I-vWhole Oranges
+I-vRed Delicious Apples
+I-vGranny Smith Apples
+I-vBananas
+I-vGolden Pineapple
+M2026-12-31 Lunch
+SYogurt Bar
+I--Plain Greek Chobani Yogurt
+I--Vanilla Yogurt
+I--Granola Oats & Honey
+SMake Your Own Waffle Station
+I--Belgian Waffles
+SCustom Deli Bar (Kiosk)
+I--Thumann's Sliced Turkey
+I--Thumann's Sliced Ham
+I--Genoa Salami
+I--Yellow American Cheese
+I--Sliced Provolone Cheese
+I--Sliced Pepperjack Cheese
+I--Mozzarella Fresh
+SDeli Bar Entree
+I--Chef's Special
+SBreads
+I-vSliced White Bread
+I-vSliced Whole Wheat Bread
+I-vSliced Rye Bread
+I-vVariety Wraps
+I-vPita Bread
+I-vEnglish Muffin
+I-vMedium Kaiser Roll
+I-v4'' Club Roll
+I-v8 Grain Bread
+SFresh Fruit
+I-vWatermelon
+I-vStrawberries
+I-vCantaloupe Melon
+I-vRed Seedless Grapes
+I-vHoneydew Melon
+I-vGreen Seedless Grapes
+I-vWhole Oranges
+I-vRed Delicious Apples
+I-vGranny Smith Apples
+I-vBananas
+I-vGolden Pineapple
+SSalad Bar
+I-vShredded Red Cabbage
+I-vCorn Kernels
+I-vBaby Spinach
+I-vBroccoli Florets
+I-vWhite Cannellini Bean
+I-vSliced Beets
+I-vShredded Carrots
+I-vCucumbers
+I-vTomato Wedges
+I-vIceberg Lettuce
+I-vSliced Mushrooms
+I-vBaby Corn
+I-vRed Onion
+I-vKidney Beans
+I-vCauliflower Florets
+I-vChopped Sweet Red Peppers
+I-vChickpeas
+I-vRomaine Lettuce
+I-vDiced Tofu
+I--Shredded Mozzarella Cheese
+I-vWhole Black Pitted Olives
+I-vRipe Sliced Olives
+I-vPepperoncini Peppers
+I-vKalamata Olives
+I--Croutons
+I--Shredded Cheddar Cheese
+I-vSeasoned Black Beans
+I--Crumbled Feta Cheese
+I--Hardboiled Eggs
+I-vSpring Mix Greens
+SSalad Dressing
+I--Bleu Cheese Dressing
+I-vBalsamic Vinegar
+I-vGolden Italian Dressing
+I-vFrench Dressing
+I--Caesar Dressing
+I--Ranch Dressing
+I--Balsamic Vinaigrette
+I-vCreamy Italian Dressing
+M2026-12-31 Dinner
 SYogurt Bar
 I--Plain Greek Chobani Yogurt
 I--Vanilla Yogurt
