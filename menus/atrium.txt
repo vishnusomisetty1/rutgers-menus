@@ -1,433 +1,3 @@
-M2026-12-29 Breakfast
-SYogurt Bar
-I--Vanilla Yogurt
-I--Plain Greek Chobani Yogurt
-I--Strawberry Yogurt
-I-vWhole Strawberries
-I-vBlueberries
-SYogurt Bar Toppings
-I--Granola Oats & Honey
-I-vCraisins
-I-vRaisins
-I-vUnsalted Sliced Almonds
-I-vUnsweetened Coconut Flakes
-I-vGolden Flax Seed
-I-vSunflower Seeds
-I--Hershey's Chocolate Chips
-SMezze Breakfast Entrees
-I--French Toast Sticks
-SMezze Breakfast Proteins
-I--Scrambled Eggs
-I--Egg Patty
-I--Egg White Patty
-I--Hardboiled Eggs
-I-vVegan Egg Patty
-I--Pork Bacon
-I--Pork Roll
-I--Pork Sausage Patties Breakfast
-I--Halal Turkey Sausage Links
-I--Baked Chorizo Sausage
-I-vSavory Plant-based Breakfast Patties
-SMezze Breakfast Sides
-I-vCrispy Cube Potatoes
-I-vSeasoned Waffle Fries
-SMezze Breakfast Bakery
-I--Kings Hawaiian Sandwich Roll
-I--Croissant
-I-v12'' Flour Tortilla
-I-vHamburger Vegan Bun
-SMezze Breakfast Toppings
-I--Shredded Cheddar Cheese
-I--Shredded Mozzarella Cheese
-I--Yellow American Cheese
-I--Sliced Pepperjack Cheese
-I--Sliced Provolone Cheese
-I-vVegan Cheese Slices
-I-vSauteed Mushrooms
-I-vDiced Tomatoes
-I-vSauteed Onion & Peppers
-I-vPico De Gallo
-I-vGuacamole
-I--Chipotle Sauce
-SHot Cereal
-I-vOatmeal
-I-vCountry Style Grits
-M2026-12-29 Lunch
-SSushi & Poke Bowls
-I-vVegetable Sushi
-I--California Roll
-I-vAvocado Sushi Rolls
-I--Shrimp Tempura Sushi
-I--Salmon Poke Bowl with Rice
-I-vTofu Poke Bowl with Rice
-I--Salmon Poke Bowl with Quinoa
-I-vTofu Poke Bowl with Quinoa
-SPi Pizza
-I--Cheese Pizza
-I--Veggie Lover's Pizza
-I--Spinach & Tomato Pizza
-I--Meat Lover's Pizza
-I--Buffalo Chicken Pizza
-I--Chicken Bacon Ranch Pizza
-I--Turkey Pepperoni Pizza
-I-vVegan Pizza
-I--White Cheese Pizza
-SBuild Your Own Pizza
-I-vPizza Crust and Sauce
-I--Shredded Mozzarella Cheese
-I-vVegan Shredded Mozzarella
-I--Turkey Pepperoni Slices
-I--Breaded Chicken Breast
-I--Pork Sausage Crumbles
-I--Pork Bacon Bits
-I-vVegan Crumbles
-I-vRipe Sliced Olives
-I-vSliced Mushrooms
-I-vRed Onion
-I-vSliced Onions
-I-vThin Sliced Red Bell Peppers
-I-vDiced Tomatoes
-I-vVegan Garlic Butter
-SMezze Proteins
-I--Grilled Halal Chicken
-I--Chicken Souvlaki
-I--Grilled Salmon
-I--Halal Beef & Lamb Gyro
-I--Falafel Mezze
-I--Spanakopita Mezze
-SMezze Bases
-I-vSteamed White Rice
-I-vBaked Brown Rice
-I-vRomaine Lettuce
-SMezze Toppings & Sides
-I-vMediterranean Lentil Salad
-I--Horiatiki Greek Salad
-I-vFajita Vegetable
-I-vGrilled Vegetables
-I-vFreshly Made Hummus
-I--Tzatziki Sauce ( Gyro Sauce)
-I--Herbed Feta Cheese
-I-vSeasoned Waffle Fries
-I-vStuffed Grape Leaves
-SSpecialty Sandwiches
-I--Scarlet Hot Crispy Chicken Sandwich
-I--Scarlet Hot Grilled Chicken Sandwich
-SKing's Hawaiian Proteins
-I--Halal Burger
-I--Crispy Chicken
-I--Grilled Halal Chicken
-I-vBlack Bean Burger
-I-v7 Grain Crispy Vegan Tenders
-I--Kh Chicken Wings
-SKing's Hawaiian Sides
-I-vSeasoned Waffle Fries
-I-vKale Ribbon Salad w/ Cranberries
-SKing's Hawaiian Toppings
-I--Yellow American Cheese
-I--Sliced Provolone Cheese
-I--Sliced Pepperjack Cheese
-I-vVegan Cheese Slices
-I-vShredded Lettuce
-I-vSliced Tomatoes
-I-vSliced Onions
-I-vSauteed Mushrooms
-I-vSauteed Onion & Peppers
-I-vPico De Gallo
-I-vScarlet Pickle De Gallo
-I-vGuacamole
-I-vPickle Spears
-I-vBanh Mi Vegetables
-SKing's Hawaiian Sauces
-I-vFrank's Buffalo Sauce
-I--Killer B's Hot Honey
-I--Garlic Parmesan Sauce
-I--Honey Bourbon Barbeque Sauce
-I-vCaribbean Jerk Sauce
-I-vMango Habanero Sauce
-SThree Chilies Proteins
-I--Chicken Taco Meat
-I--Baja Shrimp
-I--Smoked Beef Brisket
-I-vVegan Taco Crumbles
-SThree Chilies Bases
-I-vSeasoned Black Beans
-I-vSteamed White Rice
-I-vBaked Brown Rice
-I-v6'' Flour Tortilla
-I-vTri Color Tortilla Chip w/ Tajin
-SThree Chilies Toppings
-I-vAsian Sesame Slaw
-I-vTajin Spiced Corn
-I--Shredded Monterey Jack Cheese
-I-vVegan Shredded Mozzarella
-I--Queso Fresco
-I--Queso Blanco Sauce
-I-vPico De Gallo
-I--Chipotle Mayonnaise
-I-vShredded Lettuce
-I--Sour Cream
-I-vAvocado Mash
-I-vSliced Scallions
-I-vSliced Jalapenos Peppers
-SGrab and Go
-I-vTri Color Tortilla Chip w/ Tajin
-I-vGuacamole
-I-vSalsa
-I--Mezze Bowl
-I-vSesame Tofu Noodle Bowl
-I--Salmon Noodle Bowl
-I--Sesame Chicken Noodle Bowl
-SGrab & Go Warmer
-I--Penne with Vodka Sauce
-I--Penne with Vodka Sauce with Chicken Tenders
-I--Penne with Vodka Sauce with Chicken Nuggets
-I--Honeystung Chicken Bag
-SSoups
-I--Chicken and Rice Soup
-I--Corn Chowder Soup
-SPrepared Salads
-I-vTabouleh Parsley Salad
-I-vAsian Cucumber Sambal
-I-vTri Color Pasta Salad
-I--Cole Slaw Salad
-I--Tomato Red Onion Fresh Mozz Salad
-I-vKale Ribbon Salad w/ Cranberries
-I-vFresh Fruit Salad
-I-vCraisins
-SSalad Bar
-I-vChopped Romaine Lettuce
-I-vSpring Mix Greens
-I-vBaby Spinach
-I-vBroccoli
-I-vSliced Mushrooms
-I-vGrape Tomatoes
-I-vRed Onion
-I-vRipe Sliced Olives
-I--Hard Boiled Eggs
-I-vThin Sliced Red Bell Peppers
-I--Shredded Mozzarella Cheese
-I--Shredded Cheddar Cheese
-I--Croutons
-I-vCraisins
-SSalad Bar Proteins
-I--Seasoned Chicken Breast
-I--Shrimp
-I--Tuna Fish
-I-vDiced Tofu
-SSalad Dressing
-I-vExtra Virgin Olive Oil
-I-vBalsamic Vinegar
-I-vItalian Dressing Packet
-I-vAtrium House Salad Dressing
-I--Ranch Dressing
-I--Caesar Dressing
-I--Bleu Cheese Dressing
-I-vFrench Dressing
-SKing's Hawaiian Breads
-I--Kings Hawaiian Sandwich Roll
-I--King's Hawaiian Pretzel Roll
-I-vHamburger Vegan Bun
-I-vSourdough Bread
-I-vMultigrain Sliced Bread
-M2026-12-29 Dinner
-SSushi & Poke Bowls
-I-vVegetable Sushi
-I--California Roll
-I-vAvocado Sushi Rolls
-I--Shrimp Tempura Sushi
-I--Salmon Poke Bowl with Rice
-I-vTofu Poke Bowl with Rice
-I--Salmon Poke Bowl with Quinoa
-I-vTofu Poke Bowl with Quinoa
-SPi Pizza
-I--Cheese Pizza
-I--Veggie Lover's Pizza
-I--Spinach & Tomato Pizza
-I--Meat Lover's Pizza
-I--Buffalo Chicken Pizza
-I--Chicken Bacon Ranch Pizza
-I--Turkey Pepperoni Pizza
-I-vVegan Pizza
-I--White Cheese Pizza
-SBuild Your Own Pizza
-I-vPizza Crust and Sauce
-I--Shredded Mozzarella Cheese
-I-vVegan Shredded Mozzarella
-I--Turkey Pepperoni Slices
-I--Breaded Chicken Breast
-I--Pork Sausage Crumbles
-I--Pork Bacon Bits
-I-vVegan Crumbles
-I-vRipe Sliced Olives
-I-vSliced Mushrooms
-I-vRed Onion
-I-vSliced Onions
-I-vThin Sliced Red Bell Peppers
-I-vDiced Tomatoes
-I-vVegan Garlic Butter
-SMezze Proteins
-I--Grilled Halal Chicken
-I--Chicken Souvlaki
-I--Grilled Salmon
-I--Halal Beef & Lamb Gyro
-I--Falafel Mezze
-I--Spanakopita Mezze
-SMezze Bases
-I-vSteamed White Rice
-I-vBaked Brown Rice
-I-vRomaine Lettuce
-SMezze Toppings & Sides
-I-vMediterranean Lentil Salad
-I--Horiatiki Greek Salad
-I-vFajita Vegetable
-I-vGrilled Vegetables
-I-vFreshly Made Hummus
-I--Tzatziki Sauce ( Gyro Sauce)
-I--Herbed Feta Cheese
-I-vSeasoned Waffle Fries
-I-vStuffed Grape Leaves
-SSpecialty Sandwiches
-I--Scarlet Hot Crispy Chicken Sandwich
-I--Scarlet Hot Grilled Chicken Sandwich
-SKing's Hawaiian Proteins
-I--Halal Burger
-I--Crispy Chicken
-I--Grilled Halal Chicken
-I-vBlack Bean Burger
-I-v7 Grain Crispy Vegan Tenders
-I--Kh Chicken Wings
-SKing's Hawaiian Sides
-I-vSeasoned Waffle Fries
-I-vKale Ribbon Salad w/ Cranberries
-SKing's Hawaiian Toppings
-I--Yellow American Cheese
-I--Sliced Provolone Cheese
-I--Sliced Pepperjack Cheese
-I-vVegan Cheese Slices
-I-vShredded Lettuce
-I-vSliced Tomatoes
-I-vSliced Onions
-I-vSauteed Mushrooms
-I-vSauteed Onion & Peppers
-I-vPico De Gallo
-I-vScarlet Pickle De Gallo
-I-vGuacamole
-I-vPickle Spears
-I-vBanh Mi Vegetables
-SKing's Hawaiian Sauces
-I-vFrank's Buffalo Sauce
-I--Killer B's Hot Honey
-I--Garlic Parmesan Sauce
-I--Honey Bourbon Barbeque Sauce
-I-vCaribbean Jerk Sauce
-I-vMango Habanero Sauce
-SThree Chilies Proteins
-I--Chicken Taco Meat
-I--Baja Shrimp
-I--Smoked Beef Brisket
-I-vVegan Taco Crumbles
-SThree Chilies Bases
-I-vSeasoned Black Beans
-I-vSteamed White Rice
-I-vBaked Brown Rice
-I-v6'' Flour Tortilla
-I-vTri Color Tortilla Chip w/ Tajin
-SThree Chilies Toppings
-I-vAsian Sesame Slaw
-I-vTajin Spiced Corn
-I--Shredded Monterey Jack Cheese
-I-vVegan Shredded Mozzarella
-I--Queso Fresco
-I--Queso Blanco Sauce
-I-vPico De Gallo
-I--Chipotle Mayonnaise
-I-vShredded Lettuce
-I--Sour Cream
-I-vAvocado Mash
-I-vSliced Scallions
-I-vSliced Jalapenos Peppers
-SGrab and Go
-I-vTri Color Tortilla Chip w/ Tajin
-I-vGuacamole
-I-vSalsa
-I--Mezze Bowl
-I-vSesame Tofu Noodle Bowl
-I--Salmon Noodle Bowl
-I--Sesame Chicken Noodle Bowl
-SGrab & Go Warmer
-I--Penne with Vodka Sauce
-I--Penne with Vodka Sauce with Chicken Tenders
-I--Penne with Vodka Sauce with Chicken Nuggets
-I--Honeystung Chicken Bag
-SSoups
-I--Chicken and Rice Soup
-I--Corn Chowder Soup
-SPrepared Salads
-I-vTabouleh Parsley Salad
-I-vAsian Cucumber Sambal
-I-vTri Color Pasta Salad
-I--Cole Slaw Salad
-I--Tomato Red Onion Fresh Mozz Salad
-I-vKale Ribbon Salad w/ Cranberries
-I-vFresh Fruit Salad
-I-vCraisins
-SSalad Bar
-I-vChopped Romaine Lettuce
-I-vSpring Mix Greens
-I-vBaby Spinach
-I-vBroccoli
-I-vSliced Mushrooms
-I-vGrape Tomatoes
-I-vRed Onion
-I-vRipe Sliced Olives
-I--Hard Boiled Eggs
-I-vThin Sliced Red Bell Peppers
-I--Shredded Mozzarella Cheese
-I--Shredded Cheddar Cheese
-I--Croutons
-I-vCraisins
-SSalad Bar Proteins
-I--Seasoned Chicken Breast
-I--Shrimp
-I--Tuna Fish
-I-vDiced Tofu
-SSalad Dressing
-I-vExtra Virgin Olive Oil
-I-vBalsamic Vinegar
-I-vItalian Dressing Packet
-I-vAtrium House Salad Dressing
-I--Ranch Dressing
-I--Caesar Dressing
-I--Bleu Cheese Dressing
-I-vFrench Dressing
-SKing's Hawaiian Breads
-I--Kings Hawaiian Sandwich Roll
-I--King's Hawaiian Pretzel Roll
-I-vHamburger Vegan Bun
-I-vSourdough Bread
-I-vMultigrain Sliced Bread
-M2026-12-29 Late Night
-SPi Pizza
-I--Meat Lover's Pizza
-I--Buffalo Chicken Pizza
-I--Cheese Pizza
-I--Chicken Bacon Ranch Pizza
-I--Veggie Lover's Pizza
-I--Turkey Pepperoni Pizza
-I-vVegan Pizza
-I--White Cheese Pizza
-SKings Hawaiian
-I--Kh Chicken Wings
-I--Chicken Fingers
-I-v7 Grain Crispy Vegan Tenders
-SKing's Hawaiian Sides & Sauces
-I-vSeasoned Waffle Fries
-I-vKale Ribbon Salad w/ Cranberries
-I--Killer B's Hot Honey
-I-vTeriyaki Sauce Glaze
-I--Garlic Parmesan Sauce
-I-vFrank's Buffalo Sauce
-I-vSweet Baby Ray's Barbecue Sauce
 M2026-12-30 Breakfast
 SYogurt Bar
 I--Vanilla Yogurt
@@ -1294,4 +864,416 @@ I--Garlic Parmesan Sauce
 I-vFrank's Buffalo Sauce
 I--Honey Bourbon Barbeque Sauce
 I-vMango Habanero Sauce
+M2027-01-01 Breakfast
+SYogurt Bar
+I--Vanilla Yogurt
+I--Plain Greek Chobani Yogurt
+I--Strawberry Yogurt
+I-vWhole Strawberries
+I-vBlueberries
+SYogurt Bar Toppings
+I--Granola Oats & Honey
+I-vCraisins
+I-vRaisins
+I-vUnsalted Sliced Almonds
+I-vUnsweetened Coconut Flakes
+I-vGolden Flax Seed
+I-vSunflower Seeds
+I--Hershey's Chocolate Chips
+SMezze Breakfast Entrees
+I--French Toast Sticks
+I--Chocolate Chip Pancake
+SMezze Breakfast Proteins
+I--Scrambled Eggs
+I--Egg Patty
+I--Egg White Patty
+I--Hardboiled Eggs
+I-vVegan Egg Patty
+I--Pork Bacon
+I--Pork Roll
+I--Pork Sausage Patties Breakfast
+I--Halal Turkey Sausage Links
+I--Baked Chorizo Sausage
+I-vSavory Plant-based Breakfast Patties
+I-vFarro
+SMezze Breakfast Sides
+I-vCrispy Cube Potatoes
+SMezze Breakfast Bakery
+I--Kings Hawaiian Sandwich Roll
+I--King's Hawaiian Pretzel Roll
+I--Croissant
+I-v12'' Flour Tortilla
+I-vHamburger Vegan Bun
+SMezze Breakfast Toppings
+I--Shredded Cheddar Cheese
+I--Shredded Mozzarella Cheese
+I--Yellow American Cheese
+I--Sliced Pepperjack Cheese
+I--Sliced Provolone Cheese
+I-vVegan Cheese Slices
+I-vSauteed Mushrooms
+I-vDiced Tomatoes
+I-vSauteed Onion & Peppers
+I-vPico De Gallo
+I-vGuacamole
+I--Chipotle Sauce
+SHot Cereal
+I-vOatmeal
+I-vCountry Style Grits
+M2027-01-01 Lunch
+SSushi & Poke Bowls
+I-vVegetable Sushi
+I--California Roll
+I-vAvocado Sushi Rolls
+I--Shrimp Tempura Sushi
+I--Salmon Poke Bowl with Rice
+I-vTofu Poke Bowl with Rice
+I--Salmon Poke Bowl with Quinoa
+I-vTofu Poke Bowl with Quinoa
+SPi Pizza
+I--Cheese Pizza
+I--Spinach & Tomato Pizza
+I--Meat Lover's Pizza
+I--Buffalo Chicken Pizza
+I--Chicken Bacon Ranch Pizza
+I--Turkey Pepperoni Pizza
+I--Veggie Lover's Pizza
+I-vVegan Pizza
+I--White Cheese Pizza
+SBuild Your Own Pizza
+I-vPizza Crust and Sauce
+I--Shredded Mozzarella Cheese
+I-vVegan Shredded Mozzarella
+I--Turkey Pepperoni Slices
+I--Breaded Chicken Breast
+I--Pork Sausage Crumbles
+I--Pork Bacon Bits
+I-vVegan Crumbles
+I-vRipe Sliced Olives
+I-vSliced Mushrooms
+I-vRed Onion
+I-vSliced Onions
+I-vThin Sliced Red Bell Peppers
+I-vDiced Tomatoes
+I-vVegan Garlic Butter
+SMezze Proteins
+I--Grilled Halal Chicken
+I--Chicken Souvlaki
+I--Grilled Salmon
+I--Halal Beef & Lamb Gyro
+I--Falafel Mezze
+I--Spanakopita Mezze
+SMezze Bases
+I-vSteamed White Rice
+I-vBaked Brown Rice
+I-vRomaine Lettuce
+SMezze Toppings & Sides
+I-vMediterranean Lentil Salad
+I--Horiatiki Greek Salad
+I-vFajita Vegetable
+I-vGrilled Vegetables
+I-vFreshly Made Hummus
+I--Tzatziki Sauce ( Gyro Sauce)
+I--Herbed Feta Cheese
+I-vSeasoned Waffle Fries
+I-vStuffed Grape Leaves
+SSpecialty Sandwiches
+I--Scarlet Hot Crispy Chicken Sandwich
+I--Scarlet Hot Grilled Chicken Sandwich
+SKing's Hawaiian Proteins
+I--Halal Burger
+I--Crispy Chicken
+I--Grilled Halal Chicken
+I-vBlack Bean Burger
+I-v7 Grain Crispy Vegan Tenders
+I--Kh Chicken Wings
+SKing's Hawaiian Sides
+I-vSeasoned Waffle Fries
+I-vKale Ribbon Salad w/ Cranberries
+SKing's Hawaiian Toppings
+I--Yellow American Cheese
+I--Sliced Provolone Cheese
+I--Sliced Pepperjack Cheese
+I-vVegan Cheese Slices
+I-vShredded Lettuce
+I-vSliced Tomatoes
+I-vSliced Onions
+I-vSauteed Mushrooms
+I-vSauteed Onion & Peppers
+I-vPico De Gallo
+I-vScarlet Pickle De Gallo
+I-vGuacamole
+I-vPickle Spears
+I-vBanh Mi Vegetables
+SKing's Hawaiian Sauces
+I-vFrank's Buffalo Sauce
+I--Killer B's Hot Honey
+I--Garlic Parmesan Sauce
+I--Honey Bourbon Barbeque Sauce
+I-vCaribbean Jerk Sauce
+I-vMango Habanero Sauce
+SThree Chilies Proteins
+I--Chicken Taco Meat
+I--Baja Shrimp
+I-vVegan Taco Crumbles
+I--Smoked Beef Brisket
+SThree Chilies Bases
+I-v6'' Flour Tortilla
+I-vSteamed White Rice
+I-vBaked Brown Rice
+I-vSeasoned Black Beans
+I-vTri Color Tortilla Chip w/ Tajin
+SThree Chilies Toppings
+I-vAsian Sesame Slaw
+I-vTajin Spiced Corn
+I--Shredded Monterey Jack Cheese
+I-vVegan Shredded Mozzarella
+I--Queso Fresco
+I--Queso Blanco Sauce
+I-vPico De Gallo
+I--Chipotle Mayonnaise
+I-vShredded Lettuce
+I--Sour Cream
+I-vAvocado Mash
+I-vSliced Scallions
+I-vSliced Jalapenos Peppers
+SGrab and Go
+I-vTri Color Tortilla Chip w/ Tajin
+I-vGuacamole
+I-vSalsa
+I--Mezze Bowl
+I-vSesame Tofu Noodle Bowl
+I--Salmon Noodle Bowl
+I--Sesame Chicken Noodle Bowl
+SGrab & Go Warmer
+I--Penne with Vodka Sauce
+I--Penne with Vodka Sauce with Chicken Tenders
+I--Penne with Vodka Sauce with Chicken Nuggets
+I--Honeystung Chicken Bag
+SSoups
+I--Lobster Bisque 5 Star
+I-vThree Bean Chili
+SPrepared Salads
+I-vTabouleh Parsley Salad
+I-vAsian Cucumber Sambal
+I-vTri Color Pasta Salad
+I--Cole Slaw Salad
+I-vQuinoa Salad
+I--Tomato Red Onion Fresh Mozz Salad
+I-vKale Ribbon Salad w/ Cranberries
+I-vFresh Fruit Salad
+I-vCraisins
+SSalad Bar
+I-vChopped Romaine Lettuce
+I-vSpring Mix Greens
+I-vBaby Spinach
+I-vBroccoli
+I-vSliced Mushrooms
+I-vGrape Tomatoes
+I-vRed Onion
+I-vRipe Sliced Olives
+I--Hard Boiled Eggs
+I-vThin Sliced Red Bell Peppers
+I--Shredded Mozzarella Cheese
+I--Shredded Cheddar Cheese
+I--Croutons
+I-vCraisins
+SSalad Bar Proteins
+I--Seasoned Chicken Breast
+I--Shrimp
+I--Tuna Fish
+I-vDiced Tofu
+SSalad Dressing
+I-vExtra Virgin Olive Oil
+I-vBalsamic Vinegar
+I-vItalian Dressing Packet
+I-vAtrium House Salad Dressing
+I--Ranch Dressing
+I--Caesar Dressing
+I--Bleu Cheese Dressing
+I-vFrench Dressing
+SKing's Hawaiian Breads
+I--Kings Hawaiian Sandwich Roll
+I--King's Hawaiian Pretzel Roll
+I-vHamburger Vegan Bun
+I-vSourdough Bread
+I-vMultigrain Sliced Bread
+M2027-01-01 Dinner
+SSushi & Poke Bowls
+I-vVegetable Sushi
+I--California Roll
+I-vAvocado Sushi Rolls
+I--Shrimp Tempura Sushi
+I--Salmon Poke Bowl with Rice
+I-vTofu Poke Bowl with Rice
+I--Salmon Poke Bowl with Quinoa
+I-vTofu Poke Bowl with Quinoa
+SPi Pizza
+I--Cheese Pizza
+I--Spinach & Tomato Pizza
+I--Meat Lover's Pizza
+I--Buffalo Chicken Pizza
+I--Chicken Bacon Ranch Pizza
+I--Turkey Pepperoni Pizza
+I--Veggie Lover's Pizza
+I-vVegan Pizza
+I--White Cheese Pizza
+SBuild Your Own Pizza
+I-vPizza Crust and Sauce
+I--Shredded Mozzarella Cheese
+I-vVegan Shredded Mozzarella
+I--Turkey Pepperoni Slices
+I--Breaded Chicken Breast
+I--Pork Sausage Crumbles
+I--Pork Bacon Bits
+I-vVegan Crumbles
+I-vRipe Sliced Olives
+I-vSliced Mushrooms
+I-vRed Onion
+I-vSliced Onions
+I-vThin Sliced Red Bell Peppers
+I-vDiced Tomatoes
+I-vVegan Garlic Butter
+SMezze Proteins
+I--Grilled Halal Chicken
+I--Chicken Souvlaki
+I--Grilled Salmon
+I--Halal Beef & Lamb Gyro
+I--Falafel Mezze
+I--Spanakopita Mezze
+SMezze Bases
+I-vSteamed White Rice
+I-vBaked Brown Rice
+I-vRomaine Lettuce
+SMezze Toppings & Sides
+I-vMediterranean Lentil Salad
+I--Horiatiki Greek Salad
+I-vFajita Vegetable
+I-vGrilled Vegetables
+I-vFreshly Made Hummus
+I--Tzatziki Sauce ( Gyro Sauce)
+I--Herbed Feta Cheese
+I-vSeasoned Waffle Fries
+I-vStuffed Grape Leaves
+SSpecialty Sandwiches
+I--Scarlet Hot Crispy Chicken Sandwich
+I--Scarlet Hot Grilled Chicken Sandwich
+SKing's Hawaiian Proteins
+I--Halal Burger
+I--Crispy Chicken
+I--Grilled Halal Chicken
+I-vBlack Bean Burger
+I-v7 Grain Crispy Vegan Tenders
+I--Kh Chicken Wings
+SKing's Hawaiian Sides
+I-vSeasoned Waffle Fries
+I-vKale Ribbon Salad w/ Cranberries
+SKing's Hawaiian Toppings
+I--Yellow American Cheese
+I--Sliced Provolone Cheese
+I--Sliced Pepperjack Cheese
+I-vVegan Cheese Slices
+I-vShredded Lettuce
+I-vSliced Tomatoes
+I-vSliced Onions
+I-vSauteed Mushrooms
+I-vSauteed Onion & Peppers
+I-vPico De Gallo
+I-vScarlet Pickle De Gallo
+I-vGuacamole
+I-vPickle Spears
+I-vBanh Mi Vegetables
+SKing's Hawaiian Sauces
+I-vFrank's Buffalo Sauce
+I--Killer B's Hot Honey
+I--Garlic Parmesan Sauce
+I--Honey Bourbon Barbeque Sauce
+I-vCaribbean Jerk Sauce
+I-vMango Habanero Sauce
+SThree Chilies Proteins
+I--Chicken Taco Meat
+I--Baja Shrimp
+I-vVegan Taco Crumbles
+I--Smoked Beef Brisket
+SThree Chilies Bases
+I-v6'' Flour Tortilla
+I-vSteamed White Rice
+I-vBaked Brown Rice
+I-vSeasoned Black Beans
+I-vTri Color Tortilla Chip w/ Tajin
+SThree Chilies Toppings
+I-vAsian Sesame Slaw
+I-vTajin Spiced Corn
+I--Shredded Monterey Jack Cheese
+I-vVegan Shredded Mozzarella
+I--Queso Fresco
+I--Queso Blanco Sauce
+I-vPico De Gallo
+I--Chipotle Mayonnaise
+I-vShredded Lettuce
+I--Sour Cream
+I-vAvocado Mash
+I-vSliced Scallions
+I-vSliced Jalapenos Peppers
+SGrab and Go
+I-vTri Color Tortilla Chip w/ Tajin
+I-vGuacamole
+I-vSalsa
+I--Mezze Bowl
+I-vSesame Tofu Noodle Bowl
+I--Salmon Noodle Bowl
+I--Sesame Chicken Noodle Bowl
+SGrab & Go Warmer
+I--Penne with Vodka Sauce
+I--Penne with Vodka Sauce with Chicken Tenders
+I--Penne with Vodka Sauce with Chicken Nuggets
+I--Honeystung Chicken Bag
+SSoups
+I--Lobster Bisque 5 Star
+I-vThree Bean Chili
+SPrepared Salads
+I-vTabouleh Parsley Salad
+I-vAsian Cucumber Sambal
+I-vTri Color Pasta Salad
+I--Cole Slaw Salad
+I-vQuinoa Salad
+I--Tomato Red Onion Fresh Mozz Salad
+I-vKale Ribbon Salad w/ Cranberries
+I-vFresh Fruit Salad
+I-vCraisins
+SSalad Bar
+I-vChopped Romaine Lettuce
+I-vSpring Mix Greens
+I-vBaby Spinach
+I-vBroccoli
+I-vSliced Mushrooms
+I-vGrape Tomatoes
+I-vRed Onion
+I-vRipe Sliced Olives
+I--Hard Boiled Eggs
+I-vThin Sliced Red Bell Peppers
+I--Shredded Mozzarella Cheese
+I--Shredded Cheddar Cheese
+I--Croutons
+I-vCraisins
+SSalad Bar Proteins
+I--Seasoned Chicken Breast
+I--Shrimp
+I--Tuna Fish
+I-vDiced Tofu
+SSalad Dressing
+I-vExtra Virgin Olive Oil
+I-vBalsamic Vinegar
+I-vItalian Dressing Packet
+I-vAtrium House Salad Dressing
+I--Ranch Dressing
+I--Caesar Dressing
+I--Bleu Cheese Dressing
+I-vFrench Dressing
+SKing's Hawaiian Breads
+I--Kings Hawaiian Sandwich Roll
+I--King's Hawaiian Pretzel Roll
+I-vHamburger Vegan Bun
+I-vSourdough Bread
+I-vMultigrain Sliced Bread
 E

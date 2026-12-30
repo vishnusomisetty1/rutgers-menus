@@ -1,286 +1,3 @@
-M2026-12-29 Breakfast
-SBagels
-I--Plain Bagels
-I--Whole Wheat Bagel
-I--Cinnamon Raisin Bagels
-I--Egg Bagel
-I--Everything Bagel
-I--Garlic Bagel
-I--Jalapeno Bagel
-I--Onion Bagel
-I--Poppy Bagel
-I--Salt Bagel
-I--Sesame Bagel
-I--Sundried Tomato Bagel
-SYogurt Bar
-I--Plain Greek Chobani Yogurt
-I--Vanilla Yogurt
-I--Strawberry Yogurt
-I--Cottage Cheese
-I--Granola Oats & Honey
-I-vCraisins
-I-vRaisins
-SFresh Fruit
-I-vBananas
-I-vCut Canteloupe
-I-vCut Honeydew Melon
-I-vCut Pineapple
-I-vGranny Smith Apples
-I-vRed Delicious Apples
-I-vGolden Delicious Apples
-I-vWhole Oranges
-I-vRed Grapefruit
-I-vGreen Seedless Grapes
-I-vRed Seedless Grapes
-I-vWatermelon
-SBreads
-I-vSliced Whole Wheat Bread
-I-vSliced White Bread
-I-vSliced Rye Bread
-I-vSliced Pumpernickel Bread
-I-vEnglish Muffin
-I-vPanini Bread
-I-vPita Bread
-I-vVariety Wraps
-M2026-12-29 Lunch
-SWok/ Mongolian Grill
-I*vGeneral Tso Sauce
-I--Chicken Thigh Strips
-I--Shrimp
-I--Mongolian Beef Strips
-I--Sweet Chili Sauce
-I--Mongolian Grill Teriyaki Sauce
-I--Mongolian Grill Garlic Sauce
-I--Mongolian Grill Spicy Duck Sauce
-I--Sweet & Sour Asian Sauce
-I-vBroccoli
-I-vRed Onion
-I-vSliced Mushrooms
-I-vChopped Sweet Red Peppers
-I-vZucchini
-I-vBaby Corn
-SPasta Station
-I--Pasta Du Jour
-I-vWhole Wheat Penne
-I-vTri Color Rotini
-I-vCrushed Tomato Sauce
-I--Carbonara Sauce
-I--Alfredo Sauce
-I-vGarlic and Oil
-I--Pesto
-I--Vodka Sauce
-I--Chicken Thigh Strips
-I--Shrimp
-I-vDiced Tofu
-I-vChickpeas
-I--Pork Bacon Bits
-I-vBroccoli
-I-vKalamata Olives
-I-vRed Onion
-I-vRipe Sliced Olives
-I-vSundried Tomato
-SYogurt Bar
-I--Plain Greek Chobani Yogurt
-I--Vanilla Yogurt
-I--Strawberry Yogurt
-I--Cottage Cheese
-I--Granola Oats & Honey
-I-vCraisins
-I-vRaisins
-SAccompaniments
-I--Sauce Sriracha Mayo
-I--Mayonnaise
-I--Chipotle Mayo
-I--Honey Pesto Mayo
-I-vSliced Mild Banana Peppers
-I--Honey Mustard
-I-vHummus
-I-vSweet Baby Ray's Barbecue Sauce
-SDeli Bar
-I--Turkey Breast
-I--Boiled Ham
-I--Cooked Salami
-I--Yellow American Cheese
-I--Sliced Swiss Cheese
-I--Sliced Provolone Cheese
-I--Tuna Salad
-I-vIceberg Lettuce
-I-vSliced Tomatoes
-I-vRed Onion
-SSalad Bar
-I-vRomaine Lettuce
-I-vBaby Spinach
-I-vSpring Mix Greens
-I-vTomato Wedges
-I-vCherry Tomatoes
-I-vCucumbers
-I-vShredded Carrots
-I-vBroccoli Florets
-I-vChopped Sweet Red Peppers
-I-vCauliflower Florets
-I-vSliced Beets
-I-vShredded Red Cabbage
-I-vSliced Mushrooms
-I-vRed Onion
-I--Crumbled Feta Cheese
-I-vChickpeas
-I-vWhole Black Pitted Olives
-I--Shredded Monterey Jack Cheese
-I--Hardboiled Eggs
-I-vDiced Tofu
-I--Croutons
-I-vWasabi Peas
-SSalad Dressing
-I-vGolden Italian Dressing
-I--Balsamic Vinaigrette
-I--Bleu Cheese Dressing
-I--Caesar Dressing
-I--Thousand Island Dressing
-I--Ranch Dressing
-I-vRaspberry Vinagrette
-I-vFrench Dressing
-SFresh Fruit
-I-vBananas
-I-vCut Canteloupe
-I-vCut Honeydew Melon
-I-vCut Pineapple
-I-vGranny Smith Apples
-I-vRed Delicious Apples
-I-vGolden Delicious Apples
-I-vWhole Oranges
-I-vRed Grapefruit
-I-vGreen Seedless Grapes
-I-vRed Seedless Grapes
-I-vWatermelon
-SBreads
-I-vSliced Whole Wheat Bread
-I-vSliced White Bread
-I-vSliced Rye Bread
-I-vSliced Pumpernickel Bread
-I-vEnglish Muffin
-I-vPanini Bread
-I-vPita Bread
-I-vVariety Wraps
-M2026-12-29 Dinner
-SWok/ Mongolian Grill
-I*vGeneral Tso Sauce
-I--Chicken Thigh Strips
-I--Shrimp
-I--Mongolian Beef Strips
-I--Sweet Chili Sauce
-I--Mongolian Grill Teriyaki Sauce
-I--Mongolian Grill Garlic Sauce
-I--Mongolian Grill Spicy Duck Sauce
-I--Sweet & Sour Asian Sauce
-I-vBroccoli
-I-vRed Onion
-I-vSliced Mushrooms
-I-vChopped Sweet Red Peppers
-I-vZucchini
-I-vBaby Corn
-SPasta Station
-I--Pasta Du Jour
-I-vWhole Wheat Penne
-I-vTri Color Rotini
-I-vCrushed Tomato Sauce
-I--Carbonara Sauce
-I--Alfredo Sauce
-I-vGarlic and Oil
-I--Pesto
-I--Vodka Sauce
-I--Chicken Thigh Strips
-I--Shrimp
-I-vDiced Tofu
-I-vChickpeas
-I-vDiced Tomatoes
-I--Baked Chorizo Sausage
-I-vBroccoli
-I-vKalamata Olives
-I-vRed Onion
-I-vRipe Sliced Olives
-I-vSundried Tomato
-SYogurt Bar
-I--Plain Greek Chobani Yogurt
-I--Vanilla Yogurt
-I--Strawberry Yogurt
-I--Cottage Cheese
-I--Granola Oats & Honey
-I-vCraisins
-I-vRaisins
-SAccompaniments
-I--Sauce Sriracha Mayo
-I--Mayonnaise
-I--Chipotle Mayo
-I--Honey Pesto Mayo
-I-vSliced Mild Banana Peppers
-I--Honey Mustard
-I-vHummus
-I-vSweet Baby Ray's Barbecue Sauce
-SDeli Bar
-I--Turkey Breast
-I--Boiled Ham
-I--Cooked Salami
-I--Yellow American Cheese
-I--Sliced Swiss Cheese
-I--Sliced Provolone Cheese
-I--Tuna Salad
-I-vIceberg Lettuce
-I-vSliced Tomatoes
-I-vRed Onion
-SSalad Bar
-I-vRomaine Lettuce
-I-vBaby Spinach
-I-vSpring Mix Greens
-I-vTomato Wedges
-I-vCherry Tomatoes
-I-vCucumbers
-I-vShredded Carrots
-I-vBroccoli Florets
-I-vChopped Sweet Red Peppers
-I-vCauliflower Florets
-I-vSliced Beets
-I-vShredded Red Cabbage
-I-vSliced Mushrooms
-I-vRed Onion
-I--Crumbled Feta Cheese
-I-vChickpeas
-I-vWhole Black Pitted Olives
-I--Shredded Monterey Jack Cheese
-I--Hardboiled Eggs
-I-vDiced Tofu
-I--Croutons
-I-vWasabi Peas
-SSalad Dressing
-I-vGolden Italian Dressing
-I--Balsamic Vinaigrette
-I--Bleu Cheese Dressing
-I--Caesar Dressing
-I--Thousand Island Dressing
-I--Ranch Dressing
-I-vRaspberry Vinagrette
-I-vFrench Dressing
-SFresh Fruit
-I-vBananas
-I-vCut Canteloupe
-I-vCut Honeydew Melon
-I-vCut Pineapple
-I-vGranny Smith Apples
-I-vRed Delicious Apples
-I-vGolden Delicious Apples
-I-vWhole Oranges
-I-vRed Grapefruit
-I-vGreen Seedless Grapes
-I-vRed Seedless Grapes
-I-vWatermelon
-SBreads
-I-vSliced Whole Wheat Bread
-I-vSliced White Bread
-I-vSliced Rye Bread
-I-vSliced Pumpernickel Bread
-I-vEnglish Muffin
-I-vPanini Bread
-I-vPita Bread
-I-vVariety Wraps
 M2026-12-30 Breakfast
 SBagels
 I--Plain Bagels
@@ -728,6 +445,289 @@ I-vPanini Bread
 I-vPita Bread
 I-vVariety Wraps
 M2026-12-31 Dinner
+SWok/ Mongolian Grill
+I*vGeneral Tso Sauce
+I--Chicken Thigh Strips
+I--Shrimp
+I--Mongolian Beef Strips
+I--Sweet Chili Sauce
+I--Mongolian Grill Teriyaki Sauce
+I--Mongolian Grill Garlic Sauce
+I--Mongolian Grill Spicy Duck Sauce
+I--Sweet & Sour Asian Sauce
+I-vBroccoli
+I-vRed Onion
+I-vSliced Mushrooms
+I-vChopped Sweet Red Peppers
+I-vZucchini
+I-vBaby Corn
+SPasta Station
+I--Pasta Du Jour
+I-vWhole Wheat Penne
+I-vTri Color Rotini
+I-vCrushed Tomato Sauce
+I--Carbonara Sauce
+I--Alfredo Sauce
+I-vGarlic and Oil
+I--Pesto
+I--Vodka Sauce
+I--Chicken Thigh Strips
+I--Shrimp
+I-vDiced Tofu
+I-vChickpeas
+I-vDiced Tomatoes
+I--Baked Chorizo Sausage
+I-vBroccoli
+I-vKalamata Olives
+I-vRed Onion
+I-vRipe Sliced Olives
+I-vSundried Tomato
+SYogurt Bar
+I--Plain Greek Chobani Yogurt
+I--Vanilla Yogurt
+I--Strawberry Yogurt
+I--Cottage Cheese
+I--Granola Oats & Honey
+I-vCraisins
+I-vRaisins
+SAccompaniments
+I--Sauce Sriracha Mayo
+I--Mayonnaise
+I--Chipotle Mayo
+I--Honey Pesto Mayo
+I-vSliced Mild Banana Peppers
+I--Honey Mustard
+I-vHummus
+I-vSweet Baby Ray's Barbecue Sauce
+SDeli Bar
+I--Turkey Breast
+I--Boiled Ham
+I--Cooked Salami
+I--Yellow American Cheese
+I--Sliced Swiss Cheese
+I--Sliced Provolone Cheese
+I--Tuna Salad
+I-vIceberg Lettuce
+I-vSliced Tomatoes
+I-vRed Onion
+SSalad Bar
+I-vRomaine Lettuce
+I-vBaby Spinach
+I-vSpring Mix Greens
+I-vTomato Wedges
+I-vCherry Tomatoes
+I-vCucumbers
+I-vShredded Carrots
+I-vBroccoli Florets
+I-vChopped Sweet Red Peppers
+I-vCauliflower Florets
+I-vSliced Beets
+I-vShredded Red Cabbage
+I-vSliced Mushrooms
+I-vRed Onion
+I--Crumbled Feta Cheese
+I-vChickpeas
+I-vWhole Black Pitted Olives
+I--Shredded Monterey Jack Cheese
+I--Hardboiled Eggs
+I-vDiced Tofu
+I--Croutons
+I-vWasabi Peas
+SSalad Dressing
+I-vGolden Italian Dressing
+I--Balsamic Vinaigrette
+I--Bleu Cheese Dressing
+I--Caesar Dressing
+I--Thousand Island Dressing
+I--Ranch Dressing
+I-vRaspberry Vinagrette
+I-vFrench Dressing
+SFresh Fruit
+I-vBananas
+I-vCut Canteloupe
+I-vCut Honeydew Melon
+I-vCut Pineapple
+I-vGranny Smith Apples
+I-vRed Delicious Apples
+I-vGolden Delicious Apples
+I-vWhole Oranges
+I-vRed Grapefruit
+I-vGreen Seedless Grapes
+I-vRed Seedless Grapes
+I-vWatermelon
+SBreads
+I-vSliced Whole Wheat Bread
+I-vSliced White Bread
+I-vSliced Rye Bread
+I-vSliced Pumpernickel Bread
+I-vEnglish Muffin
+I-vPanini Bread
+I-vPita Bread
+I-vVariety Wraps
+M2027-01-01 Breakfast
+SBagels
+I--Plain Bagels
+I--Whole Wheat Bagel
+I--Cinnamon Raisin Bagels
+I--Egg Bagel
+I--Everything Bagel
+I--Garlic Bagel
+I--Jalapeno Bagel
+I--Onion Bagel
+I--Poppy Bagel
+I--Salt Bagel
+I--Sesame Bagel
+I--Sundried Tomato Bagel
+SYogurt Bar
+I--Plain Greek Chobani Yogurt
+I--Vanilla Yogurt
+I--Strawberry Yogurt
+I--Cottage Cheese
+I--Granola Oats & Honey
+I-vCraisins
+I-vRaisins
+SFresh Fruit
+I-vBananas
+I-vCut Canteloupe
+I-vCut Honeydew Melon
+I-vCut Pineapple
+I-vGranny Smith Apples
+I-vRed Delicious Apples
+I-vGolden Delicious Apples
+I-vWhole Oranges
+I-vRed Grapefruit
+I-vGreen Seedless Grapes
+I-vRed Seedless Grapes
+I-vWatermelon
+SBreads
+I-vSliced Whole Wheat Bread
+I-vSliced White Bread
+I-vSliced Rye Bread
+I-vSliced Pumpernickel Bread
+I-vEnglish Muffin
+I-vPanini Bread
+I-vPita Bread
+I-vVariety Wraps
+M2027-01-01 Lunch
+SWok/ Mongolian Grill
+I*vGeneral Tso Sauce
+I--Chicken Thigh Strips
+I--Shrimp
+I--Mongolian Beef Strips
+I--Sweet Chili Sauce
+I--Mongolian Grill Teriyaki Sauce
+I--Mongolian Grill Garlic Sauce
+I--Mongolian Grill Spicy Duck Sauce
+I--Sweet & Sour Asian Sauce
+I-vBroccoli
+I-vRed Onion
+I-vSliced Mushrooms
+I-vChopped Sweet Red Peppers
+I-vZucchini
+I-vBaby Corn
+SPasta Station
+I--Pasta Du Jour
+I-vWhole Wheat Penne
+I-vTri Color Rotini
+I-vCrushed Tomato Sauce
+I--Carbonara Sauce
+I--Alfredo Sauce
+I-vGarlic and Oil
+I--Pesto
+I--Vodka Sauce
+I--Chicken Thigh Strips
+I--Shrimp
+I-vDiced Tofu
+I-vChickpeas
+I--Pork Bacon Bits
+I-vBroccoli
+I-vKalamata Olives
+I-vRed Onion
+I-vRipe Sliced Olives
+I-vSundried Tomato
+SYogurt Bar
+I--Plain Greek Chobani Yogurt
+I--Vanilla Yogurt
+I--Strawberry Yogurt
+I--Cottage Cheese
+I--Granola Oats & Honey
+I-vCraisins
+I-vRaisins
+SAccompaniments
+I--Sauce Sriracha Mayo
+I--Mayonnaise
+I--Chipotle Mayo
+I--Honey Pesto Mayo
+I-vSliced Mild Banana Peppers
+I--Honey Mustard
+I-vHummus
+I-vSweet Baby Ray's Barbecue Sauce
+SDeli Bar
+I--Turkey Breast
+I--Boiled Ham
+I--Cooked Salami
+I--Yellow American Cheese
+I--Sliced Swiss Cheese
+I--Sliced Provolone Cheese
+I--Tuna Salad
+I-vIceberg Lettuce
+I-vSliced Tomatoes
+I-vRed Onion
+SSalad Bar
+I-vRomaine Lettuce
+I-vBaby Spinach
+I-vSpring Mix Greens
+I-vTomato Wedges
+I-vCherry Tomatoes
+I-vCucumbers
+I-vShredded Carrots
+I-vBroccoli Florets
+I-vChopped Sweet Red Peppers
+I-vCauliflower Florets
+I-vSliced Beets
+I-vShredded Red Cabbage
+I-vSliced Mushrooms
+I-vRed Onion
+I--Crumbled Feta Cheese
+I-vChickpeas
+I-vWhole Black Pitted Olives
+I--Shredded Monterey Jack Cheese
+I--Hardboiled Eggs
+I-vDiced Tofu
+I--Croutons
+I-vWasabi Peas
+SSalad Dressing
+I-vGolden Italian Dressing
+I--Balsamic Vinaigrette
+I--Bleu Cheese Dressing
+I--Caesar Dressing
+I--Thousand Island Dressing
+I--Ranch Dressing
+I-vRaspberry Vinagrette
+I-vFrench Dressing
+SFresh Fruit
+I-vBananas
+I-vCut Canteloupe
+I-vCut Honeydew Melon
+I-vCut Pineapple
+I-vGranny Smith Apples
+I-vRed Delicious Apples
+I-vGolden Delicious Apples
+I-vWhole Oranges
+I-vRed Grapefruit
+I-vGreen Seedless Grapes
+I-vRed Seedless Grapes
+I-vWatermelon
+SBreads
+I-vSliced Whole Wheat Bread
+I-vSliced White Bread
+I-vSliced Rye Bread
+I-vSliced Pumpernickel Bread
+I-vEnglish Muffin
+I-vPanini Bread
+I-vPita Bread
+I-vVariety Wraps
+M2027-01-01 Dinner
 SWok/ Mongolian Grill
 I*vGeneral Tso Sauce
 I--Chicken Thigh Strips
